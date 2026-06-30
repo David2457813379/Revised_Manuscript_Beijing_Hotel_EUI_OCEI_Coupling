@@ -1,0 +1,558 @@
+! ------------------------------------------------------------
+! Auto-generated hotel baseline model: sample_1528
+! Route: LHS parameters -> function-generated IDF -> EnergyPlus loads -> engineering end-use postprocess
+! ------------------------------------------------------------
+
+Version,
+  25.2;
+
+Timestep,
+  6;
+
+Building,
+  sample_1528,
+  32.341338,
+  Suburbs,
+  0.04,
+  0.4,
+  FullExterior,
+  25,
+  6;
+
+SimulationControl,
+  No,
+  No,
+  No,
+  NO,
+  Yes;
+
+RunPeriod,
+  Annual,
+  1,
+  1,
+  ,
+  12,
+  31,
+  ,
+  ,
+  Yes,
+  Yes,
+  No,
+  Yes,
+  Yes,
+  No;
+
+GlobalGeometryRules,
+  UpperLeftCorner,
+  CounterClockWise,
+  Relative;
+
+Site:GroundTemperature:BuildingSurface,
+  18,
+  18,
+  18,
+  18,
+  18,
+  18,
+  18,
+  18,
+  18,
+  18,
+  18,
+  18;
+
+ScheduleTypeLimits,
+  Fraction,
+  0,
+  1,
+  Continuous;
+
+ScheduleTypeLimits,
+  Temperature,
+  -60,
+  200,
+  Continuous,
+  Temperature;
+
+ScheduleTypeLimits,
+  Any Number;
+
+Schedule:Constant,
+  Always On,
+  Fraction,
+  1.0;
+
+Schedule:Constant,
+  Heat Setpoint Sch,
+  Temperature,
+  20.190824;
+
+Schedule:Constant,
+  Cool Setpoint Sch,
+  Temperature,
+  25.231123;
+
+Schedule:Constant,
+  Activity Level Sch,
+  Any Number,
+  120;
+
+Schedule:Compact,
+  OccFracSch,
+  Fraction,
+  Through: 12/31,
+  For: AllDays,
+  Until: 08:00, 0.15,
+  Until: 16:00, 1.0,
+  Until: 24:00, 0.15;
+
+Schedule:Compact,
+  LoadFracSch,
+  Fraction,
+  Through: 12/31,
+  For: AllDays,
+  Until: 08:00, 0.15,
+  Until: 16:00, 1.0,
+  Until: 24:00, 0.15;
+
+Material:NoMass,
+  Wall_Res,
+  Rough,
+  1.60705,
+  0.90,
+  0.70,
+  0.70;
+
+Material:NoMass,
+  Roof_Res,
+  Rough,
+  4.536171,
+  0.90,
+  0.70,
+  0.70;
+
+Material:NoMass,
+  Floor_Res,
+  Rough,
+  4.272039,
+  0.90,
+  0.70,
+  0.70;
+
+Construction,
+  ExtWallConstr,
+  Wall_Res;
+
+Construction,
+  RoofConstr,
+  Roof_Res;
+
+Construction,
+  FloorConstr,
+  Floor_Res;
+
+WindowMaterial:SimpleGlazingSystem,
+  GLZ_N,
+  1.40489,
+  0.368595,
+  0.75;
+
+Construction,
+  WINCON_N,
+  GLZ_N;
+
+WindowMaterial:SimpleGlazingSystem,
+  GLZ_S,
+  0.88123,
+  0.353066,
+  0.75;
+
+Construction,
+  WINCON_S,
+  GLZ_S;
+
+WindowMaterial:SimpleGlazingSystem,
+  GLZ_E,
+  1.440869,
+  0.223165,
+  0.75;
+
+Construction,
+  WINCON_E,
+  GLZ_E;
+
+WindowMaterial:SimpleGlazingSystem,
+  GLZ_W,
+  1.31633,
+  0.229592,
+  0.75;
+
+Construction,
+  WINCON_W,
+  GLZ_W;
+
+Zone,
+  HotelZone;
+
+BuildingSurface:Detailed,
+  SouthWall,
+  Wall,
+  ExtWallConstr,
+  HotelZone,
+  ,
+  Outdoors,
+  ,
+  SunExposed,
+  WindExposed,
+  0.5,
+  4,
+  0,
+  0,
+  20.249736,
+  0,
+  0,
+  0,
+  49.371058,
+  0,
+  0,
+  49.371058,
+  0,
+  20.249736;
+
+BuildingSurface:Detailed,
+  EastWall,
+  Wall,
+  ExtWallConstr,
+  HotelZone,
+  ,
+  Outdoors,
+  ,
+  SunExposed,
+  WindExposed,
+  0.5,
+  4,
+  49.371058,
+  0,
+  20.249736,
+  49.371058,
+  0,
+  0,
+  49.371058,
+  18,
+  0,
+  49.371058,
+  18,
+  20.249736;
+
+BuildingSurface:Detailed,
+  NorthWall,
+  Wall,
+  ExtWallConstr,
+  HotelZone,
+  ,
+  Outdoors,
+  ,
+  SunExposed,
+  WindExposed,
+  0.5,
+  4,
+  49.371058,
+  18,
+  20.249736,
+  49.371058,
+  18,
+  0,
+  0,
+  18,
+  0,
+  0,
+  18,
+  20.249736;
+
+BuildingSurface:Detailed,
+  WestWall,
+  Wall,
+  ExtWallConstr,
+  HotelZone,
+  ,
+  Outdoors,
+  ,
+  SunExposed,
+  WindExposed,
+  0.5,
+  4,
+  0,
+  18,
+  20.249736,
+  0,
+  18,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  20.249736;
+
+BuildingSurface:Detailed,
+  GroundFloor,
+  Floor,
+  FloorConstr,
+  HotelZone,
+  ,
+  Ground,
+  ,
+  NoSun,
+  NoWind,
+  1.0,
+  4,
+  0,
+  18,
+  0,
+  49.371058,
+  18,
+  0,
+  49.371058,
+  0,
+  0,
+  0,
+  0,
+  0;
+
+BuildingSurface:Detailed,
+  Roof,
+  Roof,
+  RoofConstr,
+  HotelZone,
+  ,
+  Outdoors,
+  ,
+  SunExposed,
+  WindExposed,
+  0.0,
+  4,
+  0,
+  0,
+  20.249736,
+  49.371058,
+  0,
+  20.249736,
+  49.371058,
+  18,
+  20.249736,
+  0,
+  18,
+  20.249736;
+
+FenestrationSurface:Detailed,
+  SouthWin,
+  Window,
+  WINCON_S,
+  SouthWall,
+  ,
+  ,
+  ,
+  1.0,
+  4,
+  4.937106,
+  0,
+  7.333258,
+  4.937106,
+  0,
+  1,
+  44.433952,
+  0,
+  1,
+  44.433952,
+  0,
+  7.333258;
+
+FenestrationSurface:Detailed,
+  EastWin,
+  Window,
+  WINCON_E,
+  EastWall,
+  ,
+  ,
+  ,
+  1.0,
+  4,
+  49.371058,
+  1.8,
+  7.333258,
+  49.371058,
+  1.8,
+  1,
+  49.371058,
+  16.2,
+  1,
+  49.371058,
+  16.2,
+  7.333258;
+
+FenestrationSurface:Detailed,
+  NorthWin,
+  Window,
+  WINCON_N,
+  NorthWall,
+  ,
+  ,
+  ,
+  1.0,
+  4,
+  44.433952,
+  18,
+  7.333258,
+  44.433952,
+  18,
+  1,
+  4.937106,
+  18,
+  1,
+  4.937106,
+  18,
+  7.333258;
+
+FenestrationSurface:Detailed,
+  WestWin,
+  Window,
+  WINCON_W,
+  WestWall,
+  ,
+  ,
+  ,
+  1.0,
+  4,
+  0,
+  16.2,
+  7.333258,
+  0,
+  16.2,
+  1,
+  0,
+  1.8,
+  1,
+  0,
+  1.8,
+  7.333258;
+
+People,
+  HotelPeople,
+  HotelZone,
+  OccFracSch,
+  People/Area,
+  ,
+  0.203,
+  ,
+  0.30,
+  autocalculate,
+  Activity Level Sch;
+
+Lights,
+  HotelLights,
+  HotelZone,
+  LoadFracSch,
+  Watts/Area,
+  ,
+  6.330457,
+  ,
+  0.0,
+  0.42,
+  0.18,
+  1.0,
+  GeneralLights;
+
+ElectricEquipment,
+  HotelEquip,
+  HotelZone,
+  LoadFracSch,
+  Watts/Area,
+  ,
+  3.578894,
+  ,
+  0.0,
+  0.30,
+  0.0,
+  PlugLoads;
+
+ZoneInfiltration:DesignFlowRate,
+  HotelInfiltration,
+  HotelZone,
+  Always On,
+  AirChanges/Hour,
+  ,
+  ,
+  ,
+  0.218663;
+
+HVACTemplate:Thermostat,
+  Hotel Thermostat,
+  Heat Setpoint Sch,
+  ,
+  Cool Setpoint Sch,
+  ;
+
+HVACTemplate:Zone:IdealLoadsAirSystem,
+  HotelZone,
+  Hotel Thermostat,
+  Always On,
+  50,
+  13,
+  0.0156,
+  0.0077,
+  NoLimit,
+  ,
+  ,
+  NoLimit,
+  ,
+  ,
+  ,
+  ,
+  ConstantSensibleHeatRatio,
+  0.7,
+  60,
+  None,
+  30,
+  Flow/Area,
+  0.0,
+  0.000586,
+  0.0,
+  ,
+  None,
+  NoEconomizer,
+  None,
+  0.70,
+  0.65;
+
+OutputControl:Table:Style,
+  CommaAndHTML;
+
+Output:SQLite,
+  SimpleAndTabular;
+
+Output:VariableDictionary,
+  Regular;
+
+Output:Table:SummaryReports,
+  AnnualBuildingUtilityPerformanceSummary;
+
+Output:Variable,
+  *,
+  Zone Ideal Loads Supply Air Total Heating Energy,
+  RunPeriod;
+
+Output:Variable,
+  *,
+  Zone Ideal Loads Supply Air Total Cooling Energy,
+  RunPeriod;
+
+Output:Variable,
+  *,
+  Zone Ideal Loads Zone Total Heating Energy,
+  RunPeriod;
+
+Output:Variable,
+  *,
+  Zone Ideal Loads Zone Total Cooling Energy,
+  RunPeriod;
+

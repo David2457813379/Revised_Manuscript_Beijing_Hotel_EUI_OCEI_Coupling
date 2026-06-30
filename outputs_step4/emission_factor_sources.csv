@@ -1,0 +1,5 @@
+﻿carrier,baseline_factor_kgco2e_per_kwh,basis,uncertainty_treatment
+electricity,0.55,North China regional grid factor used in the manuscript accounting boundary,Low/high electricity and illustrative grid-decarbonisation scenarios
+natural_gas,0.202,Natural-gas combustion factor used in the manuscript accounting boundary,Held constant in grid and COP stress tests
+district_heating,0.22,District-heating factor used in the manuscript accounting boundary,Held constant except in explicit heating stress tests if added
+district_cooling,0.16022222222222224,Derived as electricity_factor / COP + auxiliary_EF = 0.55 / 4.5 + 0.038,COP sensitivity scenarios with COP = 3.5 and COP = 5.5

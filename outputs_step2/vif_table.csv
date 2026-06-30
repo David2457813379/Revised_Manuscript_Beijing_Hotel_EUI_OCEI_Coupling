@@ -1,0 +1,40 @@
+﻿feature,feature_full,VIF
+orientation_sin,Sine term of overall building orientation (-),6.377177670574068
+orientation_cos,Cosine term of overall building orientation (-),6.36754818364223
+floor_num,Total number of floors (floors),3.372843215285875
+room_count,Total number of guest rooms (rooms),2.708470477261561
+footprint_area_m2,Building footprint area = main building length × main building width (m²),2.3265277631441057
+window_type_2,Window construction type dummy: Type 2 relative to Type 1 baseline (-),1.5208226819312587
+window_type_3,Window construction type dummy: Type 3 relative to Type 1 baseline (-),1.5128379942760142
+room_area,Floor area of a single guest room (m²),1.2380253331956956
+aspect_ratio,Building length-to-width ratio (-),1.0395744603053938
+public_area,Total area of public areas (m²),1.013865677846128
+cop_heating,COP of heat pump heating (-),1.0118249543034128
+u_roof,Heat transfer coefficient of roof (W/(m²·K)),1.0114054234797043
+dhw_temp,Domestic hot water supply temperature (°C),1.0106303189065264
+wwr,Overall window-to-wall ratio (-),1.010232518329161
+u_win_e,Heat transfer coefficient of east-facing windows (W/(m²·K)),1.0100849183042349
+insul_thick,External wall insulation layer thickness (m),1.0100619912915252
+boiler_eff,Thermal efficiency of hot water boiler (-),1.0100268217207276
+light_power,Indoor lighting power density (W/m²),1.0100183988155977
+roof_insul_thick,Roof insulation layer thickness (m),1.0099882924099524
+u_win_n,Heat transfer coefficient of north-facing windows (W/(m²·K)),1.009930671553055
+cop_cooling,Rated COP of refrigeration unit (-),1.0097049430214042
+operation_hours,Total annual operating hours of system (h),1.0096738002793948
+shgc_e,Solar heat gain coefficient of east-facing windows (-),1.0089489553678388
+u_wall,Heat transfer coefficient of main external wall structure (W/(m²·K)),1.0088872096188075
+u_win_s,Heat transfer coefficient of south-facing windows (W/(m²·K)),1.0084070120880166
+equip_power,Indoor equipment power density (W/m²),1.0079289085331196
+cool_set,Summer cooling set temperature (°C),1.0078575621067962
+heat_set,Winter heating set temperature (°C),1.0077491915522447
+shgc_w,Solar heat gain coefficient of west-facing windows (-),1.0075705589923232
+occupancy_density,Personnel density (person/m²),1.0073028291664814
+u_win_w,Heat transfer coefficient of west-facing windows (W/(m²·K)),1.0072144141739845
+u_ground,Heat transfer coefficient of ground foundation (W/(m²·K)),1.0070677723988852
+shgc_s,Solar heat gain coefficient of south-facing windows (-),1.0070117473565046
+floor_height,Standard floor height (m),1.0066004030121847
+fresh_air_ach,Fresh air exchange rate (times/h),1.0064988826183876
+wall_thick,External wall structure thickness (m),1.0059902697113094
+dhw_per_person,Daily domestic hot water consumption per capita (m³/(person·d)),1.005886909926147
+shgc_n,Solar heat gain coefficient of north-facing windows (-),1.0057849114185113
+fan_eff,Efficiency of air conditioning fan (-),1.0054098368126876

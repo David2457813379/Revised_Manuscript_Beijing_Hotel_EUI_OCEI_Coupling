@@ -1,0 +1,3 @@
+﻿model,best_params
+Poly3-RidgeCV,None
+MLP,"{'model__hidden_layer_sizes': (128, 64), 'model__alpha': np.float64(0.00021544346900318823), 'model__activation': 'tanh'}"

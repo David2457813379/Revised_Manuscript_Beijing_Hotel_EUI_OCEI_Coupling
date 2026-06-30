@@ -1,0 +1,2 @@
+﻿sample_id,selected_model,model_source,simulated_EUI_kWh_m2_year,predicted_EUI_kWh_m2_year,absolute_error_kWh_m2_year,percent_error,OCEI_kgCO2e_m2_year,floor_num,room_count,dhw_per_person,dhw_temp,wwr,cop_cooling,boiler_eff
+sample_7699,Poly3-RidgeCV,loaded from outputs_step3\models\Poly3-RidgeCV_eui_model.joblib,136.66963475685782,134.70118359697676,1.968451159881056,1.4402988369604046,47.783611739427016,9,118,0.1508051509886,45.8028054222417,0.4706622994900664,4.44148230679804,0.8628592804655786

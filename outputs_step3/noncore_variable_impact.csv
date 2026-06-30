@@ -1,0 +1,4 @@
+﻿model,r2_18vars,r2_fullvars,delta_full_minus_18,elapsed_seconds,interpretation_scope
+Poly3-RidgeCV,0.9976112178189028,0.892089984557195,-0.10552123326170781,233.91961359999914,EnergyPlus surrogate-fidelity comparison; not a real-building irrelevance claim
+Poly2-ElasticNetCV,0.9941455858147394,0.9950260800101527,0.0008804941954132506,12.423764099999971,EnergyPlus surrogate-fidelity comparison; not a real-building irrelevance claim
+XGBoost,0.9797519159661867,0.9670774999974734,-0.012674415968713326,1.5953642999993463,EnergyPlus surrogate-fidelity comparison; not a real-building irrelevance claim
