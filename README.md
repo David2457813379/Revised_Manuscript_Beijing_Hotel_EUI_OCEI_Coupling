@@ -197,3 +197,10 @@ Validation outputs are quality-assurance artifacts unless explicitly archived as
 - The measured-EUI benchmark quantifies simulation-to-real scale and boundary differences; it is not empirical calibration.
 - OCEI results depend on declared emission factors and carrier-mapping assumptions. Decarbonisation cases are sensitivity or stress-test scenarios unless a specific projection source is cited.
 - Manuscript-facing figures use English labels, manuscript-consistent parameter names, readable legends, and checked annotation placement.
+## Workflow Skill and Revision History
+
+- Reusable workflow skill: [skills/mdpi-sustainable-manuscript-workflow](skills/mdpi-sustainable-manuscript-workflow/SKILL.md)
+- Skill usage guide: [skills/README.md](skills/README.md)
+- Chronological repository index: [docs/REVISION_REPOSITORY_INDEX.md](docs/REVISION_REPOSITORY_INDEX.md)
+
+These resources document the manuscript-revision, reviewer-response, reproducibility, production-proof, encoding, and archival workflow without changing the research code or evidence outputs.

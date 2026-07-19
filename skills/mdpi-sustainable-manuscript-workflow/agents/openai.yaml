@@ -1,0 +1,6 @@
+﻿interface:
+  display_name: "MDPI Manuscript Workflow"
+  short_description: "Organize MDPI proof and revision workflows"
+  default_prompt: "Use $mdpi-sustainable-manuscript-workflow to organize this research workspace and prepare a traceable manuscript or MDPI proof workflow."
+policy:
+  allow_implicit_invocation: true
